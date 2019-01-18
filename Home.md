@@ -3,11 +3,13 @@ Welcome to the GDUT Biomimetics and Intelligent Robotics Lab (BIRLs) repository,
 Our code currently uses ROS kinectic and Ubuntu 16.04. Please take a look at all of our demos.
 To use this repo, please follow the following Installation Instructions.
 
-*  Summary
-*  Dependence
-*  Video
-*  Quickstart
-*  FAQ
+# Overview
+
+*  [Summary](https://github.com/Jiongyu/activity-anticipation/wiki#summary)
+*  [Dependence](https://github.com/Jiongyu/activity-anticipation/wiki#dependence)
+*  [Video](https://github.com/Jiongyu/activity-anticipation/wiki#video)
+*  [Quickstart](https://github.com/Jiongyu/activity-anticipation/wiki#video)
+*  [FAQ](https://github.com/Jiongyu/activity-anticipation/wiki#faq)
 
 # Summary
 This ros package is to show the SRNN prediction about some human activity useing the CAD120 dataset. 
