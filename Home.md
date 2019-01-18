@@ -33,7 +33,8 @@ nose = 1.1.2
 # Video 
 You can access this website to get video:
 
-https://www.youtube.com/watch?v=xLSMvLl0jds&feature=youtu.be
+Youtube: https://www.youtube.com/watch?v=xLSMvLl0jds&feature=youtu.be
+Youku: 
 
 # Quickstart
 Beofore you run this node, please make sure your computer have been download theCAD120 dateset you can get 
