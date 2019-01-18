@@ -35,7 +35,7 @@ You can access this website to get video:
 
 Youtube: https://www.youtube.com/watch?v=xLSMvLl0jds&feature=youtu.be
 
-Youku: 
+Youku: http://v.youku.com/v_show/id_XNDAxODgyMzUyMA==.html?spm=a2h3j.8428770.3416059.1
 
 # Quickstart
 Beofore you run this node, please make sure your computer have been download theCAD120 dateset you can get from this webist http://pr.cs.cornell.edu/humanactivities/ and put it in the _**.src/activity-anticipation/src/**_ .
