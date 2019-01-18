@@ -7,7 +7,6 @@ To use this repo, please follow the following Installation Instructions.
 *  Dependence
 *  Overview
 *  Video
-*  Structure
 *  Quickstart
 *  FAQ
 
@@ -30,14 +29,25 @@ matplotlib = 2.0.2
 
 nose = 1.1.2
 
-# Overview
-
 # Video 
 You can access this website to get video:
+
+https://www.youtube.com/watch?v=xLSMvLl0jds&feature=youtu.be
 
 # Quickstart
 Beofore you run this node, please make sure your computer have been download theCAD120 dateset you can get 
  from this webist http://pr.cs.cornell.edu/humanactivities/.
+
+## ROS init:
+
+    mkdir -p SRNN/src && cd SRNN/src/
+    git clone https://github.com/Jiongyu/activity-anticipation
+    cd ..
+    catkin_make
+    source devel/setup.bash
+
+
+## code start:
 
 Firstly,you should to run the  **readData.py**  to generate train,test,groud truth file.
 
@@ -55,7 +65,7 @@ Finally,you should to run the **having_meal.py and RVIZ** to show the consquence
 
 `rosrun activity-anticipation having_meal.py`
 
-All right , you will set the consquence in the RVIZ.
+All right , you will see the consquence in the RVIZ.
 
 
 
