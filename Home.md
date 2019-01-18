@@ -1,5 +1,65 @@
+# Home
 Welcome to the GDUT Biomimetics and Intelligent Robotics Lab (BIRLs) repository, activity-anticipation wiki!
-
 Our code currently uses ROS kinectic and Ubuntu 16.04. Please take a look at all of our demos.
-
 To use this repo, please follow the following Installation Instructions.
+
+*  Summary
+***
+
+*  Dependence
+*  Overview
+*  Video
+*  Structure
+*  Quickstart
+*  FAQ
+
+# Summary
+This ros package is to show the SRNN prediction about some human activity useing the CAD120 dataset. 
+
+If you want to get more information ,please access : 
+> http://pr.cs.cornell.edu/humanactivities/.
+
+# Dependence
+ubuntu = 16.04
+
+Ros = kinetic
+
+theano = 0.9
+
+numpy = 1.9.3 
+
+matplotlib = 2.0.2
+
+nose = 1.1.2
+
+# Overview
+
+# Video 
+You can access this website to get video:
+
+# Quickstart
+Beofore you run this node, please make sure your computer have been download theCAD120 dateset you can get 
+ from this webist http://pr.cs.cornell.edu/humanactivities/.
+
+Firstly,you should to run the  **readData.py**  to generate train,test,groud truth file.
+
+`rosrun activity-anticipation readData.py`
+
+Secondly, you should to run the **activity-rnn-full-model.py** to train model and it will genearte checkpoints file.
+
+`rosrun activity-anticipation activity-rnn-full-model.py`
+
+Thirdly,you should to run the **activity_prediction_sharedrnn.py** to generate the prediction file.
+
+`rosrun activity-anticipation activity_prediction_sharedrnn.py`
+
+Finally,you should to run the **having_meal.py and RVIZ** to show the consquence about detection and anticipation.
+
+`rosrun activity-anticipation having_meal.py`
+
+All right , you will set the consquence in the RVIZ.
+
+
+
+
+
