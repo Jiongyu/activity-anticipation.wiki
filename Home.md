@@ -5,7 +5,6 @@ To use this repo, please follow the following Installation Instructions.
 
 *  Summary
 *  Dependence
-*  Overview
 *  Video
 *  Quickstart
 *  FAQ
@@ -66,6 +65,11 @@ Finally,you should to run the **having_meal.py and RVIZ** to show the consquence
 `rosrun activity-anticipation having_meal.py`
 
 All right , you will see the consquence in the RVIZ.
+
+# FAQ
+
+https://github.com/Jiongyu/activity-anticipation/issues
+
 
 
 
