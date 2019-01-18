@@ -8,7 +8,7 @@ To use this repo, please follow the following Installation Instructions.
 *  [Summary](https://github.com/Jiongyu/activity-anticipation/wiki#summary)
 *  [Dependence](https://github.com/Jiongyu/activity-anticipation/wiki#dependence)
 *  [Video](https://github.com/Jiongyu/activity-anticipation/wiki#video)
-*  [Quickstart](https://github.com/Jiongyu/activity-anticipation/wiki#video)
+*  [Quickstart](https://github.com/Jiongyu/activity-anticipation/wiki#Quickstart)
 *  [FAQ](https://github.com/Jiongyu/activity-anticipation/wiki#faq)
 
 # Summary
