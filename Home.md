@@ -38,7 +38,7 @@ Youtube: https://www.youtube.com/watch?v=xLSMvLl0jds&feature=youtu.be
 Youku: 
 
 # Quickstart
-Beofore you run this node, please make sure your computer have been download theCAD120 dateset and put it in the _**.src/activity-anticipation/src/**_ you can get from this webist http://pr.cs.cornell.edu/humanactivities/.
+Beofore you run this node, please make sure your computer have been download theCAD120 dateset you can get from this webist http://pr.cs.cornell.edu/humanactivities/ and put it in the _**.src/activity-anticipation/src/**_ .
 
 ## ROS init:
 
