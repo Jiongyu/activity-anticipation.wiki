@@ -4,8 +4,6 @@ Our code currently uses ROS kinectic and Ubuntu 16.04. Please take a look at all
 To use this repo, please follow the following Installation Instructions.
 
 *  Summary
-***
-
 *  Dependence
 *  Overview
 *  Video
