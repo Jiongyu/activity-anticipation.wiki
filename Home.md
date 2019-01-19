@@ -33,7 +33,7 @@ nose = 1.1.2
 # Video 
 You can access this website to get video:
 
-Youtube: https://www.youtube.com/watch?v=xLSMvLl0jds&feature=youtu.be
+Youtube: https://www.youtube.com/channel/UCVpZP1oKUq2jH4agHBC0oMQ
 
 Youku: http://v.youku.com/v_show/id_XNDAxODgyMzUyMA==.html?spm=a2h3j.8428770.3416059.1
 
