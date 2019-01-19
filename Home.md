@@ -71,9 +71,11 @@ All right , you will see the consquence in the RVIZ.
 
 # FAQ
 
-1. 
+1. how to you get the mean of the pik file about ground truth,test,train,prediction?
 
-https://github.com/Jiongyu/activity-anticipation/issues
+https://github.com/Jiongyu/activity-anticipation/blob/master/src/activity-anticipation/scripts/README.rst
+
+
 
 
 
