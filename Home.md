@@ -58,9 +58,9 @@ Thirdly,you should to run the **activity_prediction_sharedrnn.py** to generate t
 
 `rosrun activity-anticipation activity_prediction_sharedrnn.py`
 
-Finally,you should to run the **having_meal.py and RVIZ** to show the consquence about detection and anticipation.
+Finally,you should to run the **show-prediciton.py and RVIZ** to show the consquence about detection and anticipation.
 
-`rosrun activity-anticipation having_meal.py`
+`rosrun activity-anticipation show-prediciton.py`
 
 All right , you will see the consquence in the RVIZ.
 
